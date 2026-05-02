@@ -1,0 +1,7 @@
+simplewiki-latest-pages-articles.xml.bz2
+wiki/filtered_articles.json
+index/
+__pycache__/
+*.pyc 
+.env
+
